@@ -1,0 +1,114 @@
+
+/* Estilos generales de la aplicación */
+body {
+    background: #111;
+    color: #ccc;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Contenedor de los formularios */
+.card {
+    background: #222;
+    margin: 30px auto;
+    max-width: 600px;
+    padding: 12px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #444;
+}
+
+/* Organización de los campos */
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.inputs input {
+    padding: 6px;
+    background: transparent;
+    border: 1px solid #666;
+    border-radius: 4px;
+    box-sizing: border-box;
+    width: 100%;
+    color: #ccc;
+}
+
+h2 {
+    text-align: center;
+    padding: 8px;
+}
+
+input[type="submit"] {
+    color: #ddd;
+    max-width: 100px;
+    margin: auto;
+}
+
+select {
+    padding: 6px;
+    background: transparent;
+    border: 1px solid #666;
+    border-radius: 4px;
+    box-sizing: border-box;
+    width: 100%;
+    color: #777;
+}
+
+label {
+    color: #ccc;
+    line-height: 2.5;
+}
+
+fieldset {
+    border: 1px solid #888;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+legend {
+    color: #ccc;
+    padding: 0 6px;
+}
+
+/* Botón de envío */
+.inputs input[type="submit"] {
+    background: #444;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.inputs input[type="submit"]:hover {
+    background: #666;
+}
+
+/* Navegación entre componentes React */
+.app {
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.navegacion {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.navegacion button {
+    padding: 10px 18px;
+    background: #444;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.navegacion button:hover {
+    background: #666;
+}
